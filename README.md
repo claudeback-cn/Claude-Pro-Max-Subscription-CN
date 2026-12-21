@@ -1,17 +1,17 @@
-<p align="center"><img src="https://claudeback.cn/claude-pro-max-banner.png" alt="Claude Pro / Max 人民币购买与开通指南 - ClaudeBack" width="100%"></p>
+<p align="center"><a href="https://claudeback.cn/?utm_source=github&utm_campaign=buyer-banner#compare"><img src="https://claudeback.cn/claude-pro-max-banner.png" alt="Claude Pro / Max 人民币购买与开通指南 - ClaudeBack" width="100%"></a></p>
 
 <p align="center">
+  <a href="https://claudeback.cn/?utm_source=github&utm_campaign=buyer-badge#compare"><img src="https://img.shields.io/badge/官网直达-claudeback.cn-d97757" alt="官网直达 claudeback.cn"></a>
   <img src="https://img.shields.io/badge/更新-2026--12--21-6f42c1" alt="更新 2026-12-21">
-  <img src="https://img.shields.io/badge/付款-人民币-d97757" alt="人民币付款">
   <img src="https://img.shields.io/badge/开通-半小时到半天-2ea44f" alt="半小时到半天开通">
   <img src="https://img.shields.io/badge/Claude_Code-支持-1f6feb" alt="支持 Claude Code">
-  <img src="https://img.shields.io/badge/客服-7×12_小时-f0883e" alt="7×12 小时人工客服">
+  <a href="https://claudeback.cn/support?utm_source=github&utm_campaign=buyer-badge"><img src="https://img.shields.io/badge/客服-7×12_小时-f0883e" alt="7×12 小时人工客服"></a>
 </p>
 
 > [!IMPORTANT]
-> **📢 没有海外信用卡也能用上 Claude Pro / Max：在 ClaudeBack 用人民币下单，付款后在订单页领取独立开通账号，半小时到半天开通；无需提交你自己的账号密码，对话直接连 Anthropic 官方，不经过 ClaudeBack 服务器。**
+> **📢 没有海外信用卡也能用上 Claude Pro / Max：在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare) 用人民币下单，付款后在订单页领取独立开通账号，半小时到半天开通；无需提交你自己的账号密码，对话直接连 Anthropic 官方，不经过 ClaudeBack 服务器。**
 >
-> 👉 **[去 ClaudeBack 看 Claude Pro / Max](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare)** ｜ **[关于 ClaudeBack 与隐私边界](https://claudeback.cn/about?utm_source=github&utm_campaign=buyer-readme)**
+> 👉 **[去 claudeback.cn 看 Pro / Max 方案](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare)** ｜ **[订阅 vs API 计算器](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=buyer-readme)** ｜ **[订单查询与领取](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme)** ｜ **[7×12 在线客服](https://claudeback.cn/support?utm_source=github&utm_campaign=buyer-readme)** ｜ **[隐私与不中转说明](https://claudeback.cn/about?utm_source=github&utm_campaign=buyer-readme)**
 
 # 🚀 Claude Pro / Max 订阅、代充还是成品号？人民币购买和开通指南（2026）
 
