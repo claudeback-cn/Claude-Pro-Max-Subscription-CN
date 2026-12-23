@@ -2,26 +2,26 @@
 
 <p align="center">
   <a href="https://claudeback.cn/?utm_source=github&utm_campaign=buyer-badge#compare"><img src="https://img.shields.io/badge/官网直达-claudeback.cn-d97757" alt="官网直达 claudeback.cn"></a>
-  <img src="https://img.shields.io/badge/更新-2026--12--21-6f42c1" alt="更新 2026-12-21">
+  <img src="https://img.shields.io/badge/更新-2026--12--23-6f42c1" alt="更新 2026-12-23">
   <img src="https://img.shields.io/badge/开通-半小时到半天-2ea44f" alt="半小时到半天开通">
   <img src="https://img.shields.io/badge/Claude_Code-支持-1f6feb" alt="支持 Claude Code">
   <a href="https://claudeback.cn/support?utm_source=github&utm_campaign=buyer-badge"><img src="https://img.shields.io/badge/客服-7×12_小时-f0883e" alt="7×12 小时人工客服"></a>
 </p>
 
 > [!IMPORTANT]
-> **📢 没有海外信用卡也能用上 Claude Pro / Max：在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare) 用人民币下单，付款后在订单页领取独立开通账号，半小时到半天开通；无需提交你自己的账号密码，对话直接连 Anthropic 官方，不经过 ClaudeBack 服务器。**
+> **📢 没有海外信用卡也能用上 Claude Pro / Max / Ultra：在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare) 用人民币下单，付款后在订单页领取独立开通账号，半小时到半天开通；无需提交你自己的账号密码，对话直接连 Anthropic 官方，不经过 ClaudeBack 服务器。**
 >
-> 👉 **[去 claudeback.cn 看 Pro / Max 方案](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare)** ｜ **[订阅 vs API 计算器](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=buyer-readme)** ｜ **[订单查询与领取](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme)** ｜ **[7×12 在线客服](https://claudeback.cn/support?utm_source=github&utm_campaign=buyer-readme)** ｜ **[隐私与不中转说明](https://claudeback.cn/about?utm_source=github&utm_campaign=buyer-readme)**
+> 👉 **[去 claudeback.cn 看 Pro / Max / Ultra 方案](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare)** ｜ **[订阅 vs API 计算器](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=buyer-readme)** ｜ **[订单查询与领取](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme)** ｜ **[7×12 在线客服](https://claudeback.cn/support?utm_source=github&utm_campaign=buyer-readme)** ｜ **[隐私与不中转说明](https://claudeback.cn/about?utm_source=github&utm_campaign=buyer-readme)**
 
-# 🚀 Claude Pro / Max 订阅、代充还是成品号？人民币购买和开通指南（2026）
+# 🚀 Claude Pro / Max / Ultra 订阅、代充还是成品号？人民币购买和开通指南（2026）
 
-> 📅 最后更新：2026-12-21 ｜ 档位、价格和额度按 Anthropic 官方页面整理，每月核对，改动见 [Claude 订阅变更记录](https://claudeback.cn/claude/changelog?utm_source=github&utm_campaign=buyer-readme)
+> 📅 最后更新：2026-12-23 ｜ 档位、价格和额度按 Anthropic 官方页面整理，每月核对，改动见 [Claude 订阅变更记录](https://claudeback.cn/claude/changelog?utm_source=github&utm_campaign=buyer-readme)
 
 ## 📑 目录
 
 - [⚡ 一分钟看懂](#-一分钟看懂)
-- [🛒 怎么买：4 步拿到 Claude Pro / Max](#-怎么买4-步拿到-claude-pro--max)
-- [🧭 Pro 还是 Max：30 秒选档](#-pro-还是-max30-秒选档)
+- [🛒 怎么买：4 步拿到 Claude 订阅账号](#-怎么买4-步拿到-claude-订阅账号)
+- [🧭 Pro、Max 还是 Ultra：30 秒选档](#-promax-还是-ultra30-秒选档)
 - [📦 交付、隐私边界与售后](#-交付隐私边界与售后)
 - [🧰 配套服务：网络和开发环境](#-配套服务网络和开发环境)
 - [❓ 买之前常问的问题](#-买之前常问的问题)
@@ -34,47 +34,48 @@
 
 ## ⚡ 一分钟看懂
 
-| | ClaudeBack 的 Claude Pro / Max |
+| | ClaudeBack 的 Claude Pro / Max / Ultra |
 | --- | --- |
 | 💰 怎么付 | 人民币下单，不需要海外信用卡 |
-| 📦 拿到什么 | 一个独立且已开通 Pro（或 Max）的 Claude 账号（成品号），有效期一个月 |
+| 📦 拿到什么 | 一个独立且已开通 Pro、Max 或 Ultra 的 Claude 账号（成品号），有效期一个月 |
 | 🔒 隐私与边界 | 下单不索要你自己的账号或密码；登录后对话直连 Anthropic 官方，不经过我们服务器 |
 | ⏱️ 多久能用 | 付款后半小时到半天，订单页查看进度与登录信息 |
 | 🛡️ 质保 | 有效期内订阅掉了，联系客服质保处理 |
-| 💻 Claude Code | Pro 和 Max 都包含，不用另外付费 |
+| 💻 Claude Code | Pro、Max、Ultra 都包含，不用另外付费 |
 | 🧰 配套 | 静态住宅 IP、海外 VPS、环境配置可以一起买 |
 | 💬 客服 | 7×12 小时人工客服（支持网页直接沟通、发图及邮件/浏览器离线提醒） |
 
-## 🛒 怎么买：4 步拿到 Claude Pro / Max
+## 🛒 怎么买：4 步拿到 Claude 订阅账号
 
 ```mermaid
 flowchart LR
-    A["① 选档<br/>Pro 或 Max"] --> B["② 人民币下单付款"]
+    A["① 选档<br/>Pro / Max / Ultra"] --> B["② 人民币下单付款"]
     B --> C["③ 订单页领取<br/>登录信息"]
     C --> D["④ 改密码<br/>开始使用"]
 ```
 
-1. **选档**：不确定选哪个，先看下面的 [30 秒选档](#-pro-还是-max30-秒选档)，或者用 [ClaudeBack](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme) 首页的「帮我选」和 [订阅与 API 月费用计算器](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=buyer-readme)。
+1. **选档**：不确定选哪个，先看下面的 [30 秒选档](#-promax-还是-ultra30-秒选档)，或者用 [ClaudeBack](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme) 首页的「帮我选」和 [订阅与 API 月费用计算器](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=buyer-readme)。
 2. **下单付款**：人民币付款，不需要提供你的任何官方账号和密码。
 3. **订单页领取**：付款后半小时到半天开通，在 [订单页](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme) 随时能看交付进度和登录信息。
 4. **改密码开始用**：收到后先在固定环境里改密码，网页、桌面版、手机 App 和 Claude Code 都用这个账号登录。
 
-## 🧭 Pro 还是 Max：30 秒选档
+## 🧭 Pro、Max 还是 Ultra：30 秒选档
 
 | 你的情况 | 建议 |
 | --- | --- |
 | 💬 聊天、写东西、查资料，偶尔写点代码 | **Pro** 就够 |
 | 🧑‍💻 每天用 Claude Code 写代码 | 先用 **Pro** 观察 `Settings > Usage`；若限额频繁打断要紧任务，或额外买用量积分的花费逼近月费差价，再升 **Max** |
 | 🔥 Pro 经常不够用，一干活就撞上限 | **Max**（5 小时与每周额度都是 Pro 的 5 倍） |
+| 🚀 重度高并发跑工程，不想被 5 小时窗口打断 | **Ultra**（原 Max 20x，每周额度为 Pro 的 10 倍，已验证账号无 5 小时窗口限制；站点目前少量供应） |
 
 > [!TIP]
-> Pro 和 Max 用的是同一批模型，Claude Code 都有，**差的只是额度与 Fable / 附带 API 权益**。详细对比见 [Claude Pro 和 Max 有什么区别](https://claudeback.cn/claude/plans/pro-vs-max?utm_source=github&utm_campaign=buyer-readme)。
+> Pro、Max、Ultra 用的是同一批模型，Claude Code 都有，**差的只是额度与 Fable / 附带 API 权益**。详细对比见 [Claude Pro 和 Max 有什么区别](https://claudeback.cn/claude/plans/pro-vs-max?utm_source=github&utm_campaign=buyer-readme) 与 [Max 和 Ultra 有什么区别](https://claudeback.cn/claude/plans/max-vs-ultra?utm_source=github&utm_campaign=buyer-readme)。
 
 ## 📦 交付、隐私边界与售后
 
 | 项目 | 说明 |
 | --- | --- |
-| 交付内容 | 独立且已开通 Pro / Max 的 Claude 账号（成品号），登录信息在 [订单页](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme) 查看 |
+| 交付内容 | 独立且已开通 Pro / Max / Ultra 的 Claude 账号（成品号），登录信息在 [订单页](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme) 查看 |
 | 需要你提供 | 不需要提供你自己的账号、密码或验证码 |
 | 对话数据流向 | 拿到账号改密码后直接在 claude.ai / 官方客户端 / Claude Code 使用，对话不经过 ClaudeBack 服务器 |
 | 开通时效 | 付款后半小时到半天 |
@@ -102,11 +103,11 @@ flowchart LR
 
 ### Q1：这是代充还是成品号？
 
-**是成品号。** 代充是充到你自己的账号上，通常要交给对方账号或配合付款；ClaudeBack 的 Claude Pro / Max 商品交付的是一个**独立的已开通账号**，你不用提供自己的账号和密码，拿到后自己改密码即可使用。
+**是成品号。** 代充是充到你自己的账号上，通常要交给对方账号或配合付款；ClaudeBack 的 Claude Pro / Max / Ultra 商品交付的是一个**独立的已开通账号**，你不用提供自己的账号和密码，拿到后自己改密码即可使用。
 
-### Q2：买了 Claude Pro / Max，拿到的是什么？
+### Q2：买了 Claude Pro / Max / Ultra，拿到的是什么？
 
-一个已开通 Pro（或 Max）的独立 Claude 账号，有效期一个月。登录信息在 [订单页](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme) 查看，收到后请先修改密码。
+一个已开通对应档位（Pro、Max 或 Ultra）的独立 Claude 账号，有效期一个月。登录信息在 [订单页](https://claudeback.cn/orders?utm_source=github&utm_campaign=buyer-readme) 查看，收到后请先修改密码。
 
 ### Q3：对话会经过 ClaudeBack 的服务器吗？怎么自己验证？
 
@@ -126,7 +127,7 @@ flowchart LR
 
 ### Q6：能用 Claude Code 吗？手机上能用吗？
 
-**都能。** Pro 和 Max 都包含 Claude Code，不用另外付费；订阅跟着账号走，网页、桌面版、手机 App 和 Claude Code 登录同一个账号即可，额度共用。
+**都能。** Pro、Max 和 Ultra 都包含 Claude Code，不用另外付费；订阅跟着账号走，网页、桌面版、手机 App 和 Claude Code 登录同一个账号即可，额度共用。
 
 ### Q7：用到一半订阅没了怎么办？
 
@@ -153,7 +154,7 @@ flowchart LR
 不是。ClaudeBack 是独立的第三方服务，与 Anthropic 无隶属关系，详见 [关于 ClaudeBack](https://claudeback.cn/about?utm_source=github&utm_campaign=buyer-readme)。
 
 > [!IMPORTANT]
-> 👉 **[去 ClaudeBack 看 Claude Pro / Max](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare)**：人民币下单，半小时到半天开通，有效期内订阅掉了可以质保。
+> 👉 **[去 ClaudeBack 看 Claude Pro / Max / Ultra](https://claudeback.cn/?utm_source=github&utm_campaign=buyer-readme#compare)**：人民币下单，半小时到半天开通，有效期内订阅掉了可以质保。
 
 ## 🔑 拿到账号后先做这 4 件事
 
